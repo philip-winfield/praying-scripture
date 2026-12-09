@@ -1,0 +1,3 @@
+What is God's response to corruption and injustice?
+
+The recent election results in South Africa indicated a significant shift in voter sentiment. For many voters, concerns about corruption and injustice involving elected and appointed officials influenced their decisions. However, corruption and injustice are not new problems...
