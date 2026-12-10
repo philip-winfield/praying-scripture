@@ -1,5 +1,4 @@
 import type { Metadata } from 'next'
-import { ContactForm } from '@/components/contact-form'
 import { FacebookIcon } from '@/components/facebook-icon'
 import { site } from '@/lib/site'
 
@@ -26,7 +25,10 @@ export default function ContactPage() {
           Find us on Facebook
         </a>
       </div>
-      <ContactForm />
+      {/* TODO: Re-enable the contact form after connecting a static-host-compatible form service. */}
+      <p className="rounded-xl border bg-card p-6 text-muted-foreground">
+        The contact form is temporarily unavailable. Please contact us on Facebook.
+      </p>
     </div>
   )
 }

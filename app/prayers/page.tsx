@@ -2,24 +2,16 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import { ArrowRight } from 'lucide-react'
 import { PostCard } from '@/components/post-card'
-import { getBookGroups, getLatestPosts } from '@/lib/posts'
+import { PrayersViewTabs } from '@/components/prayers-view-tabs'
+import { getBookGroups } from '@/lib/posts'
 import { site } from '@/lib/site'
-import { cn } from '@/lib/utils'
 
 export const metadata: Metadata = {
   title: 'Prayers',
   description: 'All prayers and reflections, grouped by book of the Bible.',
 }
 
-const views = [
-  { value: 'book', label: 'By book', href: '/prayers' },
-  { value: 'latest', label: 'Latest', href: '/prayers?view=latest' },
-] as const
-
-export default async function PrayersPage({ searchParams }: { searchParams: Promise<{ view?: string }> }) {
-  const { view } = await searchParams
-  const activeView = view === 'latest' ? 'latest' : 'book'
-
+export default function PrayersPage() {
   return (
     <div className="mx-auto max-w-5xl px-4 py-12 sm:px-6 md:py-16">
       <header className="mb-8 flex flex-col gap-3">
@@ -29,45 +21,10 @@ export default async function PrayersPage({ searchParams }: { searchParams: Prom
         </p>
       </header>
 
-      <nav aria-label="Sort prayers" className="mb-8">
-        <ul className="inline-flex rounded-full border bg-card p-1">
-          {views.map((option) => {
-            const isActive = option.value === activeView
-            return (
-              <li key={option.value}>
-                <Link
-                  href={option.href}
-                  scroll={false}
-                  aria-current={isActive ? 'page' : undefined}
-                  className={cn(
-                    'block rounded-full px-4 py-1.5 text-sm font-medium transition-colors',
-                    isActive ? 'bg-primary text-primary-foreground' : 'text-primary hover:bg-accent',
-                  )}
-                >
-                  {option.label}
-                </Link>
-              </li>
-            )
-          })}
-        </ul>
-      </nav>
+      <PrayersViewTabs activeView="book" />
 
-      {activeView === 'latest' ? <LatestView /> : <ByBookView />}
+      <ByBookView />
     </div>
-  )
-}
-
-function LatestView() {
-  const posts = getLatestPosts()
-
-  if (posts.length === 0) return <p className="text-muted-foreground">No prayers have been added yet.</p>
-
-  return (
-    <section aria-label="Latest prayers" className="grid gap-6 md:grid-cols-2">
-      {posts.map((post) => (
-        <PostCard key={`${post.bookSlug}/${post.slug}`} post={post} />
-      ))}
-    </section>
   )
 }
 
