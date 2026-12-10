@@ -1,3 +1,4 @@
+// TODO: Restore this API route when the site has a server runtime.
 import { NextResponse, type NextRequest } from 'next/server'
 
 export async function GET(request: NextRequest) {

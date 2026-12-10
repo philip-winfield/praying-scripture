@@ -33,7 +33,7 @@ export default function HomePage() {
       <section className="mx-auto max-w-5xl px-4 py-12 sm:px-6 md:py-16">
         <div className="mb-8 flex items-baseline justify-between gap-4">
           <h2 className="font-serif text-3xl font-semibold text-foreground">Latest</h2>
-          <Link href="/prayers?view=latest" className="text-sm font-medium text-primary hover:underline">
+          <Link href="/prayers/latest" className="text-sm font-medium text-primary hover:underline">
             View all
           </Link>
         </div>
