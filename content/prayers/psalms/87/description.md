@@ -1,7 +1,7 @@
 Is it possible for enemies to be reconciled?
 
 Is it possible for enemies, with enormously different ideologies, to be reconciled and work together?
-June the 14^th was a historic day in South Africa when the ruling party of thirty years formed a Government of National Unity with two former oppositions parties.
+June the 14th was a historic day in South Africa when the ruling party of thirty years formed a Government of National Unity with two former oppositions parties.
 Can South Africa be freed from the consequence of the mistakes of the past?
 Many families, communities and nations suffer because of the mistakes of their ancestors.
 
