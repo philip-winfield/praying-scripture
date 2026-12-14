@@ -1,0 +1,2 @@
+Praise God for the thousands of missionaries and their families who, in response to the Holy Spirit’s leading, offered their lives as a living sacrifice to bring the good news of Jesus to the people of Africa enslaved by sin and their fellow Africans. May you be assured of your important and vital role in building onto their wonderful legacy.
+As a discussion prompt compare the words of the meditation with Isaiah 19.
