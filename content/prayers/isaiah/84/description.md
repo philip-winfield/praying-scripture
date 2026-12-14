@@ -1,0 +1,15 @@
+When will the night of oppression end?
+
+The hostility of Hamas and Hezbollah supported by Iran against Isarael, is the modern-day equivalent of the ancient hostility between the descendants of Ishmael and Esau against the descendants of Jacob. Today the spiritual descendants of Ishmael and Esau may be regarded as followers of Islam. Most Muslims are desirous to live in peace and harmony with their neighbours. This is evident in many countries like South Africa where for generations, they live peacefully with neighbours of other faiths and over time positively influenced the language and local customs.
+
+However, there are minority sects, who based on their fundamental beliefs, repress other Muslims and non-Muslim believers. For example, in some Muslim communities, women are denied education and in other areas sectarian violence is instigated between peace loving Shia and Sunni Muslims and in theocratic states Christians are vehemently persecuted for openly practising their faith.
+
+Isaiah when writing about Judah’s hostile neighbours, wrote two brief cryptic messages relating to Judah’s eastern neighbours, Edom, and Arabia. The oracles were most likely written during the Assyrian attempts to control the area and depicts their relentless attacks on these communities.
+
+Isaiah with wordplay used the names and their meanings of several descendants of Abraham to convey his grim message. These are Essau’s descendants who lived in Seir, and Edom, three descendants of Ishmael (Dumah, Tema and Kedar) and Abraham’s descendants (Dedan) through his concubine.
+
+For the reflection, the spiritual descendants of Esau, Ishmael, and Dedan are interpreted as the followers of Islam. Dumah, the land of silence is interpreted as the frightening world where the Christ’s followers are silenced and even imprisoned or executed for praying or sharing the gospel with their neighbours. Those persecuted appeal to Christ asking when he will avenge their martyrdom.
+
+Ezekiel in his end time prophecy describes a confederation of nations led by Gog and joined by the Dedanites who seek to destroy God’s chosen people. John, in Revelation expands on this end time vision by describing how Gog, symbolising all the forces of evil united against God and his people, will be consumed by a fire from heaven. In the second message of the reflection, Dedan is interpreted as all the evil powers waged against God and his people. The people of Tema are interpreted as the sons and daughters of Ishmael who hunger and thirst for the spiritual relief that only Jesus can offer. As the people of Tema fled from the sword of the marauding Assyrian army, they are reminded that the words and teachings of Jesus are powerful and relevant today. Nothing in all creation is hidden from him. To him alone is everyone accountable.
+
+The continuing retaliatory attacks of Hamas, Hezbollah and Iran against Israel is enflaming the deep-seated wounds of ancient angers and resentments. Pray that those on both sides of the conflict may hunger and thirst for the love and peace and reconciliation offered by the Risen Christ.
