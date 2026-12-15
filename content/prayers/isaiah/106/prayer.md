@@ -70,3 +70,5 @@ For he is gentle and humble in heart.
 He will lead with compassion,
 and those who follow him
 will find rest for their souls.
+
+Based on Isaiah 40:1-11

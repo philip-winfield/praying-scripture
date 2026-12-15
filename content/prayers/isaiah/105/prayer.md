@@ -76,3 +76,5 @@ because he willingly poured out his life to death.
 He was condemned with rebels;
 yet he bore the sins of many people,
 and he now lives forever interceding on their behalf.”
+
+Based on Isaiah 52:13-53:12

@@ -73,3 +73,5 @@ may consider and understand,
 that I am the resurrection and the life.
 Those who believe in me, even though they die will live.
 Everyone who lives and believes in me will never die.”
+
+Based on Isaiah 41:1-4, 8-20

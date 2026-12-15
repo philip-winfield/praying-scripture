@@ -12,4 +12,4 @@ This extraordinary prophecy reminds us that God is not limited by circumstances,
 
 As God called Cyrus for a particular role in the redemptive history of Israel, so Jesus calls each follower by name. The reflection follows the structure of Isaiah’s oracle and opens with the voice of Jesus exhorting his followers today to continue with the original mission.
 
-Though you may doubt that Jesus has a purpose for your life, may you courageously allow him to stir your spirit to obey him. As we learn to obey him in small matters, he often leads us to greater works for the Kingdom.
+Though you may doubt that Jesus has a purpose for your life, may you courageously allow him to stir your spirit to obey him. As we learn to obey him in small matters, he often leads us to *greater works* for the Kingdom.

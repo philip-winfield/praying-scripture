@@ -4,7 +4,7 @@ Life often brings unexpected challenges, disappointments and circumstances beyon
 
 Yet Father's love is not limited to comforting us in difficult circumstances. Through his Holy Spirit, he continually transforms our thoughts, attitudes and behaviour, enabling us to reflect Christ's love in our relationships with others.
 
-The prophet Micah describes God's faithful people living among the nations like dew and showers upon the grass, bringing life and blessing wherever they are scattered. Their influence comes not from human strength or worldly power, but from God.
+The prophet Micah describes God's faithful people living among the nations like *dew and showers upon the grass*, bringing life and blessing wherever they are scattered. Their influence comes not from human strength or worldly power, but from God.
 
 Micah then describes how God will remove everything that competes with his people's trust in him. What was originally a warning against Israel's dependence on military strength and idolatry becomes, through the teaching of Jesus and his apostles, an invitation to examine our own lives.
 

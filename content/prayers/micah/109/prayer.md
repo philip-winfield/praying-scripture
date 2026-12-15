@@ -44,3 +44,5 @@ so that you may be able to stand,
 taking up the shield of faith.
 Open your eyes and look around you.
 The fields are already ripe for harvest.”
+
+Based on Micah 4:9-13

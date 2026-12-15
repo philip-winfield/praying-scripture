@@ -8,4 +8,4 @@ Yet Isaiah proclaimed that, despite this overwhelming power, God still had a pla
 
 The reflection that follows shows that Jesus is the ultimate answer to Isaiah’s rhetorical questions, as described by the New Testament writers.
 
-When you feel crushed and unable to go on, wondering “Does Jesus see my troubles?” remember you can call on him to renew your strength. Even if your faith feels weak, you can rely on his care and provision. Do not limit the power and grace of Jesus because of your own uncertainty. He is never too distracted to listen, never too weak to act. When we are weak, he is our strength.
+When you feel crushed and unable to go on, wondering *“Does Jesus see my troubles?”* remember you can call on him to renew your strength. Even if your faith feels weak, you can rely on his care and provision. Do not limit the power and grace of Jesus because of your own uncertainty. He is never too distracted to listen, never too weak to act. When we are weak, he is our strength.

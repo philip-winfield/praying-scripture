@@ -53,3 +53,5 @@ crowned with everlasting joy.
 He will wipe every tear from their eyes,
 and there will be no more death or sorrow or crying or pain.
 All these things are gone forever.
+
+Based on Isaiah 35:1-10

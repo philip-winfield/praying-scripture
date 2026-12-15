@@ -6,20 +6,20 @@ All the displaced people are loved unconditionally by their creator and Father.
 Sadly, many of the refugees are shunned and treated as unwelcome visitors.
 
 Isaiah predicted the mass exodus of refugees from Jerusalem and wrote a scathing oracle against the leaders of that city.
-In his oracle concerning Jerusalem, the prophet calls Jerusalem by a cryptic name Ariel, which has two different meanings:
-The one meaning is ‘Altar Hearth’, which in the context of the temple sacrifices on altar fires and the fiery onslaught and bloodshed of the Assyrian and later Babylonian invasion seems appropriate.
-The other meaning is ‘Lion of God’, which could be a reference to the failure of Jerusalem’s citizens to meet God’s expectation for them.
-He predicted that the citizens will be mourning and crying and in deep humiliation will whisper from the ground like a ghost conjured up from the grave.
+In his oracle concerning Jerusalem, the prophet calls Jerusalem by a cryptic name *Ariel*, which has two different meanings:
+The one meaning is *‘Altar Hearth’*, which in the context of the temple sacrifices on altar fires and the fiery onslaught and bloodshed of the Assyrian and later Babylonian invasion seems appropriate.
+The other meaning is *‘Lion of God’*, which could be a reference to the failure of Jerusalem’s citizens to meet God’s expectation for them.
+He predicted that the citizens *will be* *mourning and crying* and in deep humiliation *will whisper from the ground like a ghost conjured up from the grave*.
 
 On Palm Sunday when Jesus came closer to Jerusalem as he saw the city ahead, he began to weep.
 Using the language from Isaiah’s oracle, he said,
-“How I wish today that you of all people would understand the way to peace.
-But now it is too late, and peace is hidden from your eyes.
-Before long, your enemies will build ramparts against your walls and encircle you and enclose you from every side.
-They will crush you to the ground, and your children with you.
-Your enemies will not leave a single stone in place, because you did not accept your opportunity for salvation.”
+*“How I wish today that you of all people would understand the way to peace.*
+*But now it is too late, and peace is hidden from your eyes.*
+*Before long, your enemies will build ramparts against your walls and encircle you and enclose you from every side.*
+*They will crush you to the ground, and your children with you.*
+*Your enemies will not leave a single stone in place, because you did not accept your opportunity for salvation.”*
 
-Jesus was filled with grief because the rejection of him by the citizens signalled the impending judgement where the temple and the city would be abandoned and left desolate (This prophecy was fulfilled 37 years later when the Romans sacked Jerusalem in AD 70).
+Jesus was filled with grief because the rejection of him by the citizens signalled the impending judgement where the temple and the city would be abandoned and left desolate (This prophecy was fulfilled 37 years later when the Romans sacked Jerusalem in AD 70)*.*
 They would not see him again until his second coming when he comes to judge the wicked.
 
 The apostle John when he relayed Jesus’s message to his Church, uses Isaiah’s description of a scroll that is sealed with seven seals.

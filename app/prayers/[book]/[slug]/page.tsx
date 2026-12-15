@@ -20,8 +20,17 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
 
 function SectionLabel({ children }: { children: React.ReactNode }) {
   return (
-    <h2 className="mb-4 text-xs font-semibold uppercase tracking-widest text-primary">{children}</h2>
+    <h2 className="mb-4 text-center text-xs font-semibold uppercase tracking-widest text-primary">{children}</h2>
   )
+}
+
+function renderDescriptionText(text: string) {
+  return text.split(/(\*[^*]+\*)/g).map((part, index) => {
+    if (part.startsWith('*') && part.endsWith('*')) {
+      return <em key={index}>{part.slice(1, -1)}</em>
+    }
+    return part
+  })
 }
 
 export default async function PostPage({ params }: Params) {
@@ -30,6 +39,9 @@ export default async function PostPage({ params }: Params) {
   if (!post) notFound()
 
   const date = formatDate(post.date)
+  const lastPrayerParagraph = post.prayer[post.prayer.length - 1]
+  const prayerFooter = lastPrayerParagraph?.startsWith('Based on ') ? lastPrayerParagraph : null
+  const prayerParagraphs = prayerFooter ? post.prayer.slice(0, -1) : post.prayer
 
   return (
     <article className="mx-auto max-w-2xl px-4 py-10 sm:px-6 md:py-16">
@@ -58,7 +70,7 @@ export default async function PostPage({ params }: Params) {
       <section aria-label="Description" className="mb-12">
         <div className="flex flex-col gap-4 text-lg leading-relaxed text-foreground">
           {post.description.map((paragraph, i) => (
-            <p key={i} className="whitespace-pre-line">{paragraph}</p>
+            <p key={i} className="whitespace-pre-line">{renderDescriptionText(paragraph)}</p>
           ))}
         </div>
       </section>
@@ -66,12 +78,13 @@ export default async function PostPage({ params }: Params) {
       <section aria-label="Prayer" className="mb-12 rounded-2xl border bg-card p-6 shadow-sm md:p-10">
         <SectionLabel>Prayer</SectionLabel>
         {post.prayerTitle && (
-          <p className="mb-5 font-serif text-2xl font-semibold text-primary">{post.prayerTitle}</p>
+          <p className="mb-5 text-center font-serif text-2xl font-semibold text-primary">{post.prayerTitle}</p>
         )}
-        <div className="flex flex-col gap-5 font-serif text-lg italic leading-loose text-foreground">
-          {post.prayer.map((paragraph, i) => (
+        <div className="flex flex-col gap-5 text-center font-serif text-lg italic leading-loose text-foreground">
+          {prayerParagraphs.map((paragraph, i) => (
             <p key={i} className="whitespace-pre-line">{paragraph}</p>
           ))}
+          {prayerFooter && <p className="text-right">{prayerFooter}</p>}
         </div>
       </section>
 

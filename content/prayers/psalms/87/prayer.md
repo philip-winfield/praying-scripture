@@ -25,3 +25,5 @@ surely now is the time for the ruler of this world to be cast out!
 Hallelujah! Salvation and glory and power belong to you Father.
 May the blessing of your forgiveness rest on all people.
 Pause
+
+Based on Psalm 3

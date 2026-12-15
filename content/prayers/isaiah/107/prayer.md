@@ -67,3 +67,5 @@ I will build my Kingdom,
 and set my captive people free.
 For I have paid the price in full.
 I, Jesus Christ, the Son of God, have spoken!”
+
+Based on Isaiah 45:1-13

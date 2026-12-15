@@ -41,3 +41,5 @@ Seek his will and learn from him,
 for he is gentle and humble in heart,
 he will gently lead you
 and you will find rest for your souls.
+
+Based on Isaiah 40:1-5, 9-11

@@ -44,3 +44,5 @@ so they scheme and kill to get it.
 Even the wild creatures cry out to you,
 for the wilderness is dying,
 and the earth groans beneath the weight of our greed.
+
+Based on Joel 1:13-20

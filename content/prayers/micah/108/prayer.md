@@ -81,3 +81,5 @@ but only those who do the will of Father.
 For you who remain faithful,
 be strong, for you are filled with the Holy Spirit
 to proclaim the truth with justice, courage, and love.
+
+Based on Micah 3:1-12

@@ -68,3 +68,5 @@ I will hand that cup with a double portion
 to your tormentors,
 those who persecuted and killed the apostles and prophets
 and all who were witnesses for Jesus.”
+
+Based on Isaiah 51:12-23

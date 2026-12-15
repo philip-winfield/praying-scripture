@@ -37,3 +37,5 @@ Those who remain in the world’s grip are desolated.
 They allow the cares of this world to choke out their faith,
 like the planting of exotic weeds.
 And the people’s joy has dried up with them.
+
+Based on Joel 1:1-12

@@ -11,6 +11,7 @@ content/prayers/<book>/<post-name>/
 ```
 
 - `verses` is the chapter and verses the post is based on. It is shown next to the book name, e.g. "Micah 6:9-16". Leave it out to show only the book.
+- Keep a source prayer's "Based on ..." footer as the final paragraph in `prayer.md`; the same reference can also be stored in `meta.json`.
 
 - Book folders use lowercase with dashes, e.g. `micah`, `psalms`, `1-john`, `song-of-solomon`.
 - `.txt` files work as well as `.md`.

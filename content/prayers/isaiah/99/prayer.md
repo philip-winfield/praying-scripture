@@ -79,3 +79,5 @@ But those who trust in Jesus will find new strength.
 They will soar high on wings like eagles.
 They will run and not grow weary.
 They will walk and not faint.
+
+Based on Isaiah 40:12-31

@@ -97,3 +97,5 @@ Blessed be the nations of the world,
 the people I have chosen.
 Blessed be my Kingdom people,
 my special possession!”
+
+Based on Isaiah 19:1-25

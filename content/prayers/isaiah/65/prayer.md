@@ -92,3 +92,5 @@ they will recognise the holiness of the Son of God.
 They will stand in awe of the Father of all humanity.
 Then the wayward will gain understanding,
 and complainers will accept instruction.”
+
+Based on Isaiah 29

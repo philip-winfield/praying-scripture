@@ -8,7 +8,7 @@ God through Isaiah had an important message for the people of Egypt. The oracle 
 
 Isaiah concludes his oracle with God’s divine plans for Egypt. There will be a gradual understanding starting in a few cities until the City of the Sun, most likely Heliopolis named after the Egyptian sun-god Re will acknowledge Israel’s God as theirs. The fulfilment of this prophesy may be considered to have occurred when many Jews settled in Egypt during the exile and established Jewish centres in the five major cities of Egypt. Or this was fulfilled in the first six centuries after Christ when Egypt and north Africa were the main centres of Christianity. Some argue that the across-the-board of Egyptians turning to God is yet to happen.
 
-The reflection follows the structure of Isaiah’s message opening with the voice of the Holy Spirit quoting Jesus. Egypt and her people are interpreted as the people of Africa from all her diverse languages, tribes, and cultures. The triple alliance of Israel, Egypt and Assyria is likened to the unity Jesus prayed for all his followers.
+The reflection follows the structure of Isaiah’s message opening with the voice of the Holy Spirit quoting Jesus. Egypt and her people are interpreted as the people of Africa from all her diverse languages, tribes, and cultures. The *triple alliance* of Israel, Egypt and Assyria is likened to the unity Jesus prayed for all his followers.
 
 May every person of Africa, no matter their language or ethnicity know and express the authority they have in Christ to practically demonstrate his reconciling and healing love for their family, friends, and community
 .
