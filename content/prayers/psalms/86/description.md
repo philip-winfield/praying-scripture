@@ -12,7 +12,7 @@ and agreements follow God’s kingdom agenda for this nation and her people, or 
 
 Psalm 2 is a coronation song for a king of Israel written under the backdrop of a conspiracy against the king and his kingdom. The psalm is relevant where there is no clear-cut political party and where national and some provincial coalition governments need to be formed. Those in coalition negotiations and agreements may either seek God’s kingdom agenda for the nation and her people, or opportunistically pursue personal gain and use their authority in fraudulent ways.
 
-The psalm is also regarded as a messianic psalm with a prophetic description of a future descendent of David who would come into the world as the Messiah and vindicate his believers and the problems they encountered. Six times the Gospels record God’s voice from heaven stating that Jesus is his dearly loved Son. Elsewhere in the New Testament phrases from the psalm are quoted to illustrate how Jesus is God’s Son to whom all must pay homage.
+The psalm is also regarded as a messianic psalm with a prophetic description of a future descendent of David who would come into the world as the Messiah and vindicate his believers and the problems they encountered. Six times the Gospels record God’s voice from heaven stating that Jesus is his *dearly loved Son*. Elsewhere in the New Testament phrases from the psalm are quoted to illustrate how Jesus is God’s Son to whom all must *pay homage*.
 
 The reflection depicts how Jesus fulfils the prophetic descriptions.
 

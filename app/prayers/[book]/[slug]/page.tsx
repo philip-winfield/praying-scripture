@@ -24,6 +24,15 @@ function SectionLabel({ children }: { children: React.ReactNode }) {
   )
 }
 
+function renderDescriptionText(text: string) {
+  return text.split(/(\*[^*]+\*)/g).map((part, index) => {
+    if (part.startsWith('*') && part.endsWith('*')) {
+      return <em key={index}>{part.slice(1, -1)}</em>
+    }
+    return part
+  })
+}
+
 export default async function PostPage({ params }: Params) {
   const { book, slug } = await params
   const post = getPost(book, slug)
@@ -58,7 +67,7 @@ export default async function PostPage({ params }: Params) {
       <section aria-label="Description" className="mb-12">
         <div className="flex flex-col gap-4 text-lg leading-relaxed text-foreground">
           {post.description.map((paragraph, i) => (
-            <p key={i} className="whitespace-pre-line">{paragraph}</p>
+            <p key={i} className="whitespace-pre-line">{renderDescriptionText(paragraph)}</p>
           ))}
         </div>
       </section>

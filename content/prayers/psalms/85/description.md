@@ -16,11 +16,11 @@ Psalm 1 is a fitting introduction to the book of Psalms. The psalm contrasts the
 
 The book of Psalms demonstrate that ultimately God honours for all eternity everyone who seeks to live according to his ways.
 
-The reflection interprets obeying God’s law and commandments as obeying Christ’s two great commandments of love. Agape is the word Jesus used when he taught about love. Agape is the highest form of love. It is the unconditional, selfless love of God for all humanity. Jesus perfectly demonstrated agape love in his life on earth, which culminated in his crucifixion. Agape love is also the reciprocal love of humans for God, which extends also to love for fellow humans. When a follower of Christ by faith receives his Holy Spirit, they receive the miraculous gift and power to agape love God and their neighbour and even their enemies.
-Agape is not like the other Greek terms for love such as storge meaning empathy love amongst family members; philia meaning friendship love; eros meaning romantic love or sexual desire and philautia meaning love of self or healthy self-esteem.
+The reflection interprets obeying God’s law and commandments as obeying Christ’s two great commandments of love. *Agape* is the word Jesus used when he taught about love. *Agape* is the highest form of love. It is the unconditional, selfless love of God for all humanity. Jesus perfectly demonstrated *agape* love in his life on earth, which culminated in his crucifixion. *Agape* love is also the reciprocal love of humans for God, which extends also to love for fellow humans. When a follower of Christ by faith receives his Holy Spirit, they receive the miraculous gift and power to *agape* love God and their neighbour and even their enemies.
+*Agape* is not like the other Greek terms for love such as *storge* meaning empathy love amongst family members; *philia* meaning friendship love; *eros* meaning romantic love or sexual desire and *philautia* meaning love of self or healthy self-esteem.
 
-As for most gifts, when we daily consciously choose to embrace Christ’s commandments of Love, so the gift of his agape love blossoms and grows.
+As for most gifts, when we daily consciously choose to embrace Christ’s commandments of Love, so the gift of his *agape* love blossoms and grows.
 
-Even though you may be angered and even fearful of the consequences of the outrageous promises made to their followers and the vitriolic accusations against their opposition, allow Jesus’ miraculous gift of agape love to guide your thoughts and reactions towards the politicians and their followers.
+Even though you may be angered and even fearful of the consequences of the outrageous promises made to their followers and the vitriolic accusations against their opposition, allow Jesus’ miraculous gift of *agape* love to guide your thoughts and reactions towards the politicians and their followers.
 
 God is not for one political party and against all others. May you have wisdom in your election choices.

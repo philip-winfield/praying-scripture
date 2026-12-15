@@ -16,7 +16,7 @@ In Isaiah’s day, the Assyrian empire was expanding aggressively, using brutal 
 
 Into this climate of anxiety and oppression, God spoke through Isaiah with a question:
 
-Why are you afraid of mere humans?
+*Why are you afraid of mere humans?*
 
 Human powers rise and fall, but God’s purposes endure.
 
