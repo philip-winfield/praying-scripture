@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import { FacebookIcon } from '@/components/facebook-icon'
+import { ContactForm } from '@/components/contact-form'
 import { site } from '@/lib/site'
 
 export const metadata: Metadata = {
@@ -13,7 +14,17 @@ export default function ContactPage() {
       <div className="flex flex-col gap-4">
         <h1 className="font-serif text-4xl font-semibold text-foreground">Contact</h1>
         <p className="leading-relaxed text-muted-foreground">
-          Have a question, a prayer request or a word of encouragement? Send a message and we will get back to you.
+          Have a question, a prayer request or a word of encouragement? Send a message and I'll get back to you, or email{' '}
+          <a
+            href="mailto:mike@winfelds.co.za?subject=Praying%20Scripture"
+            className="font-medium text-primary underline underline-offset-4 hover:text-primary/80"
+          >
+            mike@winfelds.co.za
+          </a>
+          .
+          <br />
+          <br />
+          Mike Winfield
         </p>
         <a
           href={site.facebookUrl}
@@ -25,10 +36,7 @@ export default function ContactPage() {
           Find us on Facebook
         </a>
       </div>
-      {/* TODO: Re-enable the contact form after connecting a static-host-compatible form service. */}
-      <p className="rounded-xl border bg-card p-6 text-muted-foreground">
-        The contact form is temporarily unavailable. Please contact us on Facebook.
-      </p>
+      <ContactForm />
     </div>
   )
 }

@@ -28,7 +28,7 @@ export function SiteFooter() {
             Follow us on Facebook
           </a>
           <p className="text-xs text-primary-foreground/60">
-            Scripture quotations are from the ESV&reg; Bible.
+            Scripture references link to the ESV&reg; Bible.
           </p>
         </div>
       </div>
