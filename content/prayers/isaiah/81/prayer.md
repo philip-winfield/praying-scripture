@@ -61,3 +61,5 @@ because the people of Israel turned down God’s offer of salvation,
 think then how much more blessing the world will share
 when Jewish people finally accept me,
 the Lion from the tribe of Judah, the Root of David!”
+
+Based on Isaiah 6:1-13

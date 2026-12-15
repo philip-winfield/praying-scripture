@@ -61,3 +61,5 @@ I correct and discipline everyone I love.
 And if judgment begins with God's household,
 what terrible fate awaits those
 who have never obeyed God's Good News?”
+
+Based on Micah 5:7-15

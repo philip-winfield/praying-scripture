@@ -50,3 +50,5 @@ What is that terrifying noise?
 It is the voice of the Son of Man
 taking vengeance against his enemies,
 beginning with the religious hypocrites.”
+
+Based on Isaiah 66:1-6

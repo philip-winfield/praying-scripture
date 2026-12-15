@@ -82,3 +82,5 @@ through his death he purchased salvation for
 those who repent and turn from their sins.
 
 “And this is my covenant with them,” says the Father: “My Spirit will not leave you, and he will teach you everything and will remind you of my words. My words will be on your lips and on the lips of your children and your children’s children—from now on and forever.” I, your Father, have spoken.
+
+Based on Isaiah 59

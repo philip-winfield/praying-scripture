@@ -30,3 +30,5 @@ all the glory of their deceptions will come to an end
 when those who hate my peace will contend no longer!
 Only a courageous few will survive.
 I, Jesus, the Son of God have spoken.”
+
+Based on Isaiah 21:11-17

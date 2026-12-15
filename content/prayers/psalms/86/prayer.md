@@ -30,3 +30,5 @@ Pay homage to Jesus, God’s dearly loved Son,
 lest you perish in your rebellion.
 Draw near to Jesus and he will draw near to you.
 What joy for all who rely and depend on Christ!
+
+Based on Psalm 2

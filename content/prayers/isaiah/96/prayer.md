@@ -37,3 +37,5 @@ to the one who is the servant of rulers:
 and every tongue will confess that you are Lord,
 and give praise to me for your obedience
 in fulfilling my faithful promises to reconcile humanity to their Creator.”
+
+Based on Isaiah 49:1-7

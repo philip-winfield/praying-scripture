@@ -62,3 +62,5 @@ all have sinned and fallen short of God’s glorious standard.
 However, anyone who believes in me is not condemned,
 but anyone who does not believe is already condemned,
 because they have not believed in the one and only Son of God.”
+
+Based on Isaiah 43:14-28

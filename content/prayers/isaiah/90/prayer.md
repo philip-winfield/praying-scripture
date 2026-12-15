@@ -80,3 +80,5 @@ Now, O Lord our God,
 rescue us from this evil power;
 then all the kingdoms of the earth will know that through Jesus,
 you alone, O Lord, are God.”
+
+Based on Isaiah 37:1-20

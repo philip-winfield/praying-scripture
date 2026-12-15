@@ -56,3 +56,5 @@ You are Christs Chosen People,
 a Royal Priesthood, God’s Very Own Possession.
 You are called Cared For,
 The Community where God Dwells!
+
+Based on Isaiah 62:1-12

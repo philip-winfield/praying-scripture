@@ -47,3 +47,5 @@ the Lord will bandage his people’s injuries and heal their wounds,
 he will live among his people
 and he will wipe every tear from their eyes.
 There will be no more death or sorrow or crying or pain.
+
+Based on Isaiah 30:18-26

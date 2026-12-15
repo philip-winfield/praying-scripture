@@ -29,3 +29,5 @@ I broke the power of the devil.
 If you accept my death, you are set free to live for me.
 If you do not stand firm in your faith,
 then you will not stand at all.”
+
+Based on Isaiah 7:1-9

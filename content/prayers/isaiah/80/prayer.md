@@ -36,3 +36,5 @@ When you see these things, your hearts will rejoice.
 You will flourish through the renewal of the Holy Spirit!
 Everyone will see Father’s hand of blessing on his servants—
 and his anger against his enemies.
+
+Based on Isaiah 66:7-14

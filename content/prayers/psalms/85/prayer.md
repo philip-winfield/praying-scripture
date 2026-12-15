@@ -17,3 +17,5 @@ The proud and arrogant will be condemned by their choices.
 The names of the rebellious will be erased from the Book of Life.
 For Jesus knows the choices of the humble who seek his will,
 but the works of the wicked will be consumed by fire.
+
+Based on Psalm 1

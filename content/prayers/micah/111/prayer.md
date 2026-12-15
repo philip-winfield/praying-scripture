@@ -52,3 +52,5 @@ to buy from him gold refined in fire,
 so that you may be rich in your relationship with him.
 As you learn to trust me,
 your life will become an example to the watching world.”
+
+Based on Micah 6:9-16

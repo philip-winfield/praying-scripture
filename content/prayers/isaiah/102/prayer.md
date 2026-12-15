@@ -26,3 +26,5 @@ I will neither fail you nor abandon you.
 My Spirit will be with you forever.
 Do not harden your hearts with unbelief,
 for only faith allows you to enter my rest."
+
+Based on Isaiah 7:10-17

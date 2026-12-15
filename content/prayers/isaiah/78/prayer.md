@@ -78,3 +78,5 @@ Father, you show mercy to anyone you choose,
 and you show compassion to anyone you choose.
 After all this, will you still restrain yourself?
 Will you keep silent, and let us wander aimlessly?
+
+Based on Isaiah 63:15-64:12

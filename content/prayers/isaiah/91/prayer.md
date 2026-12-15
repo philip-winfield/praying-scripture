@@ -59,3 +59,5 @@ Those who received Christ’s authority have gone out from Jerusalem
 making disciples from every tribe, language, people and nation.
 The passionate commit of Christ’s Holy Spirit
 is making this happen!
+
+Based on Isaiah 37:21-32

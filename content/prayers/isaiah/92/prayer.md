@@ -34,3 +34,5 @@ anointing them with oil in the name of Jesus.
 Such a prayer offered in faith will heal the sick,
 and the Lord will make you well.
 And if you have committed any sins, you will be forgiven.
+
+Based on Isaiah 38:1-8, 21-22

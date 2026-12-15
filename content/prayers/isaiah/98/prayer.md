@@ -40,3 +40,5 @@ they are all a delusion, worthless things.
 All idols,
 and the spirit behind them,
 are empty wind!”
+
+Based on Isaiah 41:21-29
