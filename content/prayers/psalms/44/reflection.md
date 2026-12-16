@@ -1,0 +1,1 @@
+As a discussion prompt and prayer compare the words of the prayer with the words of the psalm. May you and your family and friend experience the peace and joy of Christ’s presence as you tell of his personal blessings.

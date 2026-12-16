@@ -1,0 +1,1 @@
+May you unashamedly continue to serve Christ’s purposes with the miraculous authority of the Kingdom of Heaven. As a discussion prompt and prayer compare the words of the prayer with the words of Psalm 144. May you experience the peace and joy of Christ’s presence during this season of uncertainty.

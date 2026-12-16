@@ -1,0 +1,1 @@
+When we stand before Jesus, may we all hear him say, "Well done good and faithful servant! Enter into the joy of your Master.” The one assurance is that what God starts in the lives of his obedient servants, he will bring to completion. As a discussion prompt compare the words of the prayer with the words of Isaiah 39.

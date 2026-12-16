@@ -1,0 +1,1 @@
+May you recognise that your faithful and diligent prayers for family, friends and society are the incense that fills the golden bowls of the heavenly worship of Jesus. As a discussion prompt and prayer compare the words of the prayer with the words of Isaiah 42:10-17.
