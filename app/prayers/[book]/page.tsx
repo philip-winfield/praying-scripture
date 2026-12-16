@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import { ArrowLeft } from 'lucide-react'
-import { PostCard } from '@/components/post-card'
+import { BookPrayerList } from '@/components/book-prayer-list'
 import { getBookGroup, getBookGroups } from '@/lib/posts'
 
 type Params = { params: Promise<{ book: string }> }
@@ -36,18 +36,14 @@ export default async function BookPage({ params }: Params) {
         All prayers
       </Link>
 
-      <header className="mb-10 flex flex-col gap-2 border-b-2 border-primary pb-4">
+      <header className="mb-5 flex flex-col gap-2">
         <h1 className="font-serif text-4xl font-semibold text-primary">{group.name}</h1>
         <p className="text-muted-foreground">
-          {group.posts.length} {group.posts.length === 1 ? 'prayer' : 'prayers'}, newest first
+          {group.posts.length} {group.posts.length === 1 ? 'prayer' : 'prayers'}
         </p>
       </header>
 
-      <div className="grid gap-6 md:grid-cols-2">
-        {group.posts.map((post) => (
-          <PostCard key={post.slug} post={post} showBook={false} />
-        ))}
-      </div>
+      <BookPrayerList posts={group.posts} />
     </div>
   )
 }
