@@ -1,0 +1,1 @@
+May you continue to faithfully and diligently prayer for family, friends and society and see the fruit of your witness. As a discussion prompt and prayer compare the words of the prayer with the words of Isaiah 43:1-4.

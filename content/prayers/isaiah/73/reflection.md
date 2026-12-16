@@ -1,0 +1,1 @@
+May you overflow with confident hope knowing that in all circumstances the anointing of the Holy Spirit will lead and guide you. As a discussion prompt compare the words of the meditation with the words of Isaiah 54.
