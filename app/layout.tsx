@@ -18,11 +18,11 @@ export const metadata: Metadata = {
   generator: 'v0.app',
   icons: {
     icon: [
-      { url: '/icon-light-32x32.png', media: '(prefers-color-scheme: light)' },
-      { url: '/icon-dark-32x32.png', media: '(prefers-color-scheme: dark)' },
-      { url: '/icon.svg', type: 'image/svg+xml' },
+      { url: '/praying-scripture/icon-light-32x32.png', media: '(prefers-color-scheme: light)' },
+      { url: '/praying-scripture/icon-dark-32x32.png', media: '(prefers-color-scheme: dark)' },
+      { url: '/praying-scripture/icon.svg', type: 'image/svg+xml' },
     ],
-    apple: '/apple-icon.png',
+    apple: '/praying-scripture/apple-icon.png',
   },
 }
 

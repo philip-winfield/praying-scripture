@@ -15,7 +15,10 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const { book, slug } = await params
   const post = getPost(book, slug)
   if (!post) return {}
-  return { title: post.title, description: post.excerpt }
+  return {
+    title: post.chapter ? `${post.book} ${post.chapter}` : post.book,
+    description: post.excerpt,
+  }
 }
 
 function SectionLabel({ children }: { children: React.ReactNode }) {
