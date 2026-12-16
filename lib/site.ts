@@ -1,6 +1,7 @@
 export const site = {
   name: 'Praying Scripture',
-  tagline: 'Meditations and prayers drawn from the books of the Bible.',
+  // tagline: 'Meditations and prayers drawn from the books of the Bible.',
+  tagline: 'Praying for answers in our vibrant, complex and interconnected society.',
   description:
     'A blog of descriptions, prayers and short reflections, grouped by book of the Bible.',
   // Replace with your Facebook page URL.

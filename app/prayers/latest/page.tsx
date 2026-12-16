@@ -4,7 +4,7 @@ import { PrayersViewTabs } from '@/components/prayers-view-tabs'
 import { getLatestPosts } from '@/lib/posts'
 
 export const metadata: Metadata = {
-  title: 'Latest prayers',
+  title: 'Latest Prayers',
   description: 'The latest prayers and reflections.',
 }
 
@@ -16,7 +16,7 @@ export default function LatestPrayersPage() {
       <header className="mb-8 flex flex-col gap-3">
         <h1 className="font-serif text-4xl font-semibold text-foreground">Prayers</h1>
         <p className="max-w-2xl leading-relaxed text-muted-foreground">
-          Each meditation offers a description, a prayer and a short reflection, grouped by the book of the Bible it draws from.
+          Meditations and prayers drawn from books of the Bible.
         </p>
       </header>
 
