@@ -2,6 +2,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { cache } from 'react'
 import { bookDisplayName, bookOrder } from './bible'
+export { formatDate } from './format-date'
 
 const CONTENT_DIR = path.join(process.cwd(), 'content', 'prayers')
 const EXTENSIONS = ['.md', '.txt']
@@ -12,6 +13,7 @@ export type Post = {
   book: string
   title: string
   date: string | null
+  chapter: number | null
   reference: string
   description: string[]
   prayerTitle: string | null
@@ -82,6 +84,7 @@ function loadPost(bookSlug: string, slug: string): Post | null {
 
   const book = bookDisplayName(bookSlug)
   const verses = typeof meta.verses === 'string' ? meta.verses.trim() : ''
+  const chapter = verses.match(/^\d{1,3}/)?.[0]
 
   return {
     slug,
@@ -89,6 +92,7 @@ function loadPost(bookSlug: string, slug: string): Post | null {
     book,
     title,
     date: meta.date ?? null,
+    chapter: chapter ? Number(chapter) : null,
     reference: verses ? `${book} ${verses}` : book,
     description,
     prayerTitle,
@@ -138,11 +142,4 @@ export function getLatestPosts(limit?: number) {
 
 export function getPost(bookSlug: string, slug: string) {
   return getAllPosts().find((post) => post.bookSlug === bookSlug && post.slug === slug) ?? null
-}
-
-export function formatDate(date: string | null) {
-  if (!date) return null
-  const parsed = new Date(`${date}T00:00:00`)
-  if (Number.isNaN(parsed.getTime())) return null
-  return parsed.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' })
 }

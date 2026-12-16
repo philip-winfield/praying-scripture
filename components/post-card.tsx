@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import { ArrowRight } from 'lucide-react'
-import { formatDate, type Post } from '@/lib/posts'
+import { formatDate } from '@/lib/format-date'
+import type { Post } from '@/lib/posts'
 
 export function PostCard({ post, showBook = true }: { post: Post; showBook?: boolean }) {
   const date = formatDate(post.date)
