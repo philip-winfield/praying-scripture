@@ -16,7 +16,7 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const group = getBookGroup(book)
   if (!group) return {}
   return {
-    title: `${group.name} prayers`,
+    title: `${group.name}`,
     description: `All prayers and reflections drawn from ${group.name}.`,
   }
 }
