@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 80" role="img" aria-labelledby="title desc">
+  <title id="title">PS Praying Scripture wordmark</title>
+  <desc id="desc">Navy serif PS initials beside the words Praying Scripture, accented with a muted gold rule.</desc>
+  <text x="6" y="62" fill="#1c2f57" font-family="Lora, Georgia, serif" font-size="62" font-weight="500" letter-spacing="-5">PS</text>
+  <path d="M88 17v46" fill="none" stroke="#b89554" stroke-linecap="round" stroke-width="2"/>
+  <text x="104" y="37" fill="#1c2f57" font-family="Lora, Georgia, serif" font-size="21" font-weight="600" letter-spacing="0.4">Praying</text>
+  <text x="104" y="61" fill="#1c2f57" font-family="Lora, Georgia, serif" font-size="21" font-weight="600" letter-spacing="0.4">Scripture</text>
+</svg>

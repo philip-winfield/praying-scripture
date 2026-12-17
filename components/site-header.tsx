@@ -6,6 +6,52 @@ import { navLinks, site } from '@/lib/site'
 import { cn } from '@/lib/utils'
 import { FacebookIcon } from './facebook-icon'
 
+function SiteWordmark() {
+  return (
+    <svg
+      aria-hidden="true"
+      className="h-12 w-[180px]"
+      viewBox="0 0 300 80"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <text
+        x="6"
+        y="62"
+        fill="#1c2f57"
+        fontFamily="var(--font-lora)"
+        fontSize="62"
+        fontWeight="500"
+        letterSpacing="-5"
+      >
+        PS
+      </text>
+      <path d="M88 17v46" fill="none" stroke="#b89554" strokeLinecap="round" strokeWidth="2" />
+      <text
+        x="104"
+        y="37"
+        fill="#1c2f57"
+        fontFamily="var(--font-lora)"
+        fontSize="21"
+        fontWeight="600"
+        letterSpacing="0.4"
+      >
+        Praying
+      </text>
+      <text
+        x="104"
+        y="61"
+        fill="#1c2f57"
+        fontFamily="var(--font-lora)"
+        fontSize="21"
+        fontWeight="600"
+        letterSpacing="0.4"
+      >
+        Scripture
+      </text>
+    </svg>
+  )
+}
+
 export function SiteHeader() {
   const pathname = usePathname()
 
@@ -13,8 +59,8 @@ export function SiteHeader() {
     <header className="sticky top-0 z-40 border-b bg-card/95 backdrop-blur">
       <div className="mx-auto flex max-w-5xl flex-col gap-3 px-4 py-3 sm:flex-row sm:items-center sm:justify-between sm:px-6">
         <div className="flex items-center justify-between">
-          <Link href="/" className="font-serif text-xl font-semibold text-primary">
-            {site.name}
+          <Link href="/" aria-label={site.name} className="flex items-center">
+            <SiteWordmark />
           </Link>
           <a
             href={site.facebookUrl}
