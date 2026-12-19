@@ -3,6 +3,7 @@ import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import { ArrowLeft } from 'lucide-react'
 import { ScriptureText } from '@/components/scripture-text'
+import { SharePrayerButton } from '@/components/share-prayer-button'
 import { formatDate, getAllPosts, getPost } from '@/lib/posts'
 
 type Params = { params: Promise<{ book: string; slug: string }> }
@@ -68,6 +69,7 @@ export default async function PostPage({ params }: Params) {
         <h1 className="font-serif text-3xl font-semibold leading-tight text-balance text-foreground md:text-4xl">
           {post.title}
         </h1>
+        <SharePrayerButton />
       </header>
 
       <section aria-label="Description" className="mb-12">
