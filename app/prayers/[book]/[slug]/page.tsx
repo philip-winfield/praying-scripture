@@ -16,7 +16,7 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const post = getPost(book, slug)
   if (!post) return {}
   return {
-    title: post.chapter ? `${post.book} ${post.chapter}` : post.book,
+    title: post.reference,
     description: post.excerpt,
   }
 }
