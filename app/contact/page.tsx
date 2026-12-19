@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import { Mail } from 'lucide-react'
 import { FacebookIcon } from '@/components/facebook-icon'
 import { ContactForm } from '@/components/contact-form'
 import { site } from '@/lib/site'
@@ -27,10 +28,19 @@ export default function ContactPage() {
           Mike Winfield
         </p>
         <a
+          href={site.mailchimpUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="inline-flex h-10 w-56 items-center gap-2 rounded-md border bg-card px-4 text-sm font-medium text-primary hover:bg-accent"
+        >
+          <Mail className="size-4" aria-hidden="true" />
+          Subscribe to Newsletter
+        </a>
+        <a
           href={site.facebookUrl}
           target="_blank"
           rel="noopener noreferrer"
-          className="mt-2 inline-flex items-center gap-2 self-start rounded-md border bg-card px-4 py-2.5 text-sm font-medium text-primary hover:bg-accent"
+          className="inline-flex h-10 w-56 items-center gap-2 rounded-md border bg-card px-4 text-sm font-medium text-primary hover:bg-accent"
         >
           <FacebookIcon className="size-4" />
           Find us on Facebook

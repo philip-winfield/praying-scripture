@@ -6,6 +6,8 @@ export const site = {
     'Praying for answers in our vibrant, complex and interconnected society.',
   // Replace with your Facebook page URL.
   facebookUrl: 'https://www.facebook.com/PrayingScriptureSA',
+  mailchimpUrl:
+    'https://prayingscripture.us16.list-manage.com/subscribe?u=422473ba841dfce681745fe9b&id=b84b4f33a4',
   // How many of the latest posts each book shows on the Prayers page before "View all".
   postsPerBook: 4,
 }
