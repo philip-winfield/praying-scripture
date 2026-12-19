@@ -8,7 +8,7 @@ import { cn } from '@/lib/utils'
 type SortOrder = 'chapter' | 'latest'
 
 export function BookPrayerList({ posts }: { posts: Post[] }) {
-  const [sortOrder, setSortOrder] = useState<SortOrder>('latest')
+  const [sortOrder, setSortOrder] = useState<SortOrder>('chapter')
   const sortedPosts = [...posts].sort((a, b) => {
     if (sortOrder === 'latest') return (b.date ?? '').localeCompare(a.date ?? '')
     if (a.chapter === null) return b.chapter === null ? 0 : 1

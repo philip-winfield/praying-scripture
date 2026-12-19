@@ -2,7 +2,7 @@ import Link from 'next/link'
 import { cn } from '@/lib/utils'
 
 const views = [
-  { value: 'book', label: 'By book', href: '/prayers' },
+  { value: 'book', label: 'Book', href: '/prayers' },
   { value: 'latest', label: 'Latest', href: '/prayers/latest' },
 ] as const
 
