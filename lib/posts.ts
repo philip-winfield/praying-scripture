@@ -14,6 +14,7 @@ export type Post = {
   title: string
   date: string | null
   chapter: number | null
+  startingVerse: number | null
   reference: string
   description: string[]
   prayerTitle: string | null
@@ -84,7 +85,8 @@ function loadPost(bookSlug: string, slug: string): Post | null {
 
   const book = bookDisplayName(bookSlug)
   const verses = typeof meta.verses === 'string' ? meta.verses.trim() : ''
-  const chapter = verses.match(/^\d{1,3}/)?.[0]
+  const chapter = verses.match(/^(\d{1,3})/)?.[1]
+  const startingVerse = verses.match(/^\d{1,3}:(\d{1,3})/)?.[1]
 
   return {
     slug,
@@ -93,6 +95,7 @@ function loadPost(bookSlug: string, slug: string): Post | null {
     title,
     date: meta.date ?? null,
     chapter: chapter ? Number(chapter) : null,
+    startingVerse: startingVerse ? Number(startingVerse) : null,
     reference: verses ? `${book} ${verses}` : book,
     description,
     prayerTitle,

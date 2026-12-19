@@ -13,7 +13,9 @@ export function BookPrayerList({ posts }: { posts: Post[] }) {
     if (sortOrder === 'latest') return (b.date ?? '').localeCompare(a.date ?? '')
     if (a.chapter === null) return b.chapter === null ? 0 : 1
     if (b.chapter === null) return -1
-    return a.chapter - b.chapter
+    const chapterOrder = a.chapter - b.chapter
+    if (chapterOrder !== 0) return chapterOrder
+    return (a.startingVerse ?? 0) - (b.startingVerse ?? 0)
   })
 
   return (
