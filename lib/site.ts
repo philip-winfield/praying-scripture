@@ -3,7 +3,7 @@ export const site = {
   // tagline: 'Meditations and prayers drawn from the books of the Bible.',
   tagline: 'Praying for answers in our vibrant, complex and interconnected society.',
   description:
-    'A blog of descriptions, prayers and short reflections, grouped by book of the Bible.',
+    'Praying for answers in our vibrant, complex and interconnected society.',
   // Replace with your Facebook page URL.
   facebookUrl: 'https://www.facebook.com/PrayingScriptureSA',
   // How many of the latest posts each book shows on the Prayers page before "View all".
