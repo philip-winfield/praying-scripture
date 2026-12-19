@@ -1,6 +1,6 @@
 import Link from 'next/link'
+import { Mail } from 'lucide-react'
 import { navLinks, site } from '@/lib/site'
-import { FacebookIcon } from './facebook-icon'
 
 export function SiteFooter() {
   return (
@@ -19,13 +19,13 @@ export function SiteFooter() {
             ))}
           </nav>
           <a
-            href={site.facebookUrl}
+            href={site.mailchimpUrl}
             target="_blank"
             rel="noopener noreferrer"
             className="flex items-center gap-2 text-sm hover:underline"
           >
-            <FacebookIcon className="size-4" />
-            Follow us on Facebook
+            <Mail className="size-4" aria-hidden="true" />
+            Subscribe to the newsletter
           </a>
           <p className="text-xs text-primary-foreground/60">
             Scripture references link to the ESV&reg; Bible.
